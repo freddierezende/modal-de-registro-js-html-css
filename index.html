@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="./scr/styles/reset.css"/>
+    <link rel="stylesheet" href="./scr/styles/index.css"/>
+
+    <title>Modal de registro</title>
+</head>
+<body>
+    <section class="main-content">
+        <div class="image-wrapper">
+            <img src="./scr/img/criando modal de registro.JPG"/>
+        </div>
+        <div class="form-wrapper">
+            <form class="login-form">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" required>
+                <label for="password">Senha</label>
+                <input type="password" id="password" required>
+                <a href="#" class="forgot-password">Esqueceu a senha?</a>
+                <a href="#" id="openModalLink" class="register-link">Ainda não tem conta? Cadastre-se aqui!</a>
+
+                <button type="submit" class="login-button">Entrar</button>
+            </form>
+        </div>
+    </section>
+        <dialog id="cadastroModal">
+            <form class="form-dialog">
+                <label for="name" class="sr-only">Nome</label>
+                <input type="text" id="name" required placeholder="Nome">
+                <label for="lastName" class="sr-only">Sobrenome</label>
+                <input type="text" id="lastName" required placeholder="Sobrenome">
+                <label for="contact" class="sr-only">Celular ou E-mail</label>
+                <input type="text" id="contact" required placeholder="Celular ou email">
+                <label for="newPassword" class="sr-only">Nova Senha</label>
+                <input type="password" id="newPassword" required placeholder="Nova Senha">
+            <div class="modal-actions">
+                <button type="button" class="closeModal">Fechar Modal</button>
+                <button type="submit" class="registerButton">Cadastrar</button>
+            </div>
+            </form>
+        </dialog>
+
+        <script src="./scr/scripts/index.js"></script>
+</body>
+</html>
